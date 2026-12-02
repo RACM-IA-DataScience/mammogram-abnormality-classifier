@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — AI in HealthCare: Breast Cancer Detection" width="100%" />
+</p>
+
 # AI in HealthCare: Breast Cancer Detection
 
 ![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20TensorFlow/Keras-blue)
